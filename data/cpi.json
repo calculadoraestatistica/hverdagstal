@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T03:30:50Z",
+ "updated": "2026-12-10T12:20:25Z",
  "table": "PRIS01",
- "period": "2026M10",
- "period_label": "oktober 2026",
- "index": 103.1,
- "yoy_pct": 2.2,
- "mom_pct": 0.5,
+ "period": "2026M11",
+ "period_label": "november 2026",
+ "index": 102.83,
+ "yoy_pct": 2.3,
+ "mom_pct": -0.3,
  "source": "Danmarks Statistik, PRIS01 (forbrugerprisindeks, 2025=100)",
  "source_url": "https://www.statistikbanken.dk/PRIS01"
 }
