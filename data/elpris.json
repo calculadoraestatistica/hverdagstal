@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:20:15Z",
+ "updated": "2027-01-01T20:20:53Z",
  "unit": "oere/kWh",
  "note": "Day-ahead spotpris ekskl. tariffer, elafgift og moms.",
  "source": "Energi Data Service (Energinet), dataset DayAheadPrices",
@@ -17,6 +17,12 @@
     "min": 49.5,
     "max": 101.8,
     "points": 96
+   },
+   "2027-01-02": {
+    "avg": 95.6,
+    "min": 50.8,
+    "max": 127.5,
+    "points": 96
    }
   },
   "DK2": {
@@ -30,6 +36,12 @@
     "avg": 55.5,
     "min": 30.5,
     "max": 97.9,
+    "points": 96
+   },
+   "2027-01-02": {
+    "avg": 90.7,
+    "min": 49.6,
+    "max": 127.0,
     "points": 96
    }
   }
